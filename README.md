@@ -27,12 +27,16 @@ The application extracts important information from PDF resumes, processes the e
 - **PDF Processing:** PyPDF
 - **Text Processing:** Regular Expressions and Python built-in modules
 - **Text Analysis:** TF-IDF and Cosine Similarity
-- **Report Generation:** PDF and CSV
+- **PDF Report Generation:** ReportLab
+- **Report Export:** PDF and CSV
 
 ## Project Structure
 
 ```text
-AI_Resume_Screening_System/
+AI-Resume-Screening-System/
+│
+├── .streamlit/
+│   └── config.toml
 │
 ├── app.py
 ├── resume_parser.py
@@ -43,12 +47,11 @@ AI_Resume_Screening_System/
 ├── candidate_ranking.py
 ├── screening_engine.py
 ├── report_generator.py
+├── make_sample_resume.py
+├── test_parser.py
 ├── requirements.txt
 ├── .gitignore
-├── README.md
-│
-├── sample_resumes/
-└── generated_reports/
+└── README.md
 ```
 
 ## Installation and Execution
@@ -56,13 +59,13 @@ AI_Resume_Screening_System/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/VedsFolio/AI-Resume-Screening-System.git
 ```
 
 ### 2. Open the Project Folder
 
 ```bash
-cd AI_Resume_Screening_System
+cd AI-Resume-Screening-System
 ```
 
 ### 3. Create a Virtual Environment
@@ -127,3 +130,7 @@ Candidates are classified into three categories:
 ## Project Purpose
 
 This project demonstrates the practical application of Python, Natural Language Processing, text similarity techniques, and automated candidate evaluation in the recruitment process.
+
+## GitHub Repository
+
+[AI Resume Screening System – GitHub](https://github.com/VedsFolio/AI-Resume-Screening-System)
